@@ -14,8 +14,8 @@
 ```
 https://kenkoooo.com/atcoder/resources/problem-models.jsonの一部分を表示
 
-### 計算式
-```ts
+### 計算式(typescript)
+```
   Math.round(
     difficulty >= 400 ? difficulty : 400 / Math.exp(1.0 - difficulty / 400)
   );
